@@ -15,8 +15,10 @@
 \LoadClass{article}
 % spacing
 \RequirePackage[margin=\ms@margin]{geometry}
-\setlength{\parskip}{1ex}
 \setlength{\parindent}{0ex}
+\setlength{\parskip}         {\medskipamount}
+\setlength{\abovedisplayskip}{\medskipamount}
+\setlength{\belowdisplayskip}{\medskipamount}
 \setlength{\abovecaptionskip}{\medskipamount}
 \setlength{\belowcaptionskip}{\medskipamount}
 \newlength{\metalabel}\setlength{\metalabel}{.15\linewidth}
