@@ -1,15 +1,17 @@
-\documentclass[blind]{ms}
+\documentclass[blind,lineno]{ms}
 \input{meta}
 \usepackage{lipsum}
 \addbibresource{main.bib}
 \begin{document}
   \input{cover}
   \maketitle
+  \linenumbers
   \section{Introduction}
   hello world
   \section{Methods}
   as shown in \cite{Last2001}:
   \begin{equation} \theta = \beta X \end{equation}
+  \nolinenumbers
   \printbibliography
   \appendix
   \part{Supplementary Methods}
