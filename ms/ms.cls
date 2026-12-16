@@ -8,6 +8,7 @@
 \DeclareStringOption[35mm]{margin}
 \DeclareStringOption[onehalf]{spacing}
 \DeclareBoolOption[false]{blind}
+\DeclareBoolOption[false]{lineno}
 \DeclareOption*{\PassOptionsToClass{\CurrentOption}{article}}
 \ExecuteOptions{}
 \ProcessKeyvalOptions*
@@ -23,6 +24,10 @@
 \setlength{\belowcaptionskip}{\medskipamount}
 \newlength{\metalabel}\setlength{\metalabel}{.15\linewidth}
 \RequirePackage[\ms@spacing spacing]{setspace}
+\ifms@lineno\RequirePackage{lineno,accsupp}
+  \def\lnfont{\scriptsize\ttfamily}
+  \renewcommand{\linenumberfont}[1]{%
+    \BeginAccSupp{ActualText={}}\lnfont{#1}\EndAccSupp{}}\fi
 % meta-data
 \RequirePackage{authblk}
 \newcommand{\blind}[1]{\ifms@blind\textsc{redacted}\else#1\fi}
