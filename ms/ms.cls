@@ -23,7 +23,7 @@
 \setlength{\abovecaptionskip}{\medskipamount}
 \setlength{\belowcaptionskip}{\medskipamount}
 \newlength{\metalabel}\setlength{\metalabel}{.15\linewidth}
-\RequirePackage[\ms@spacing spacing]{setspace}
+\RequirePackage[\ms@spacing spacing,nodisplayskipstretch]{setspace}
 \ifms@lineno\RequirePackage{lineno,accsupp}
   \def\lnfont{\scriptsize\ttfamily}
   \renewcommand{\linenumberfont}[1]{%
